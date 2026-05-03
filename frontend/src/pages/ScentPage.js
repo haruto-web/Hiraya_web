@@ -80,16 +80,16 @@ export default function ScentPage() {
   return (
     <div>
       {/* Hero */}
-      <section className={`bg-gradient-to-br ${scent.color} opacity-90 py-24 px-6 text-center border-b border-gold-light`}>
+      <section className={`bg-gradient-to-br ${scent.color} opacity-90 py-16 md:py-24 px-4 md:px-6 text-center border-b border-gold-light`}>
         <p className="text-xs tracking-[0.5em] uppercase text-hiraya-brown opacity-60 mb-3">{scent.category}</p>
-        <h1 className="font-serif text-6xl md:text-8xl text-hiraya-brown tracking-wide mb-4">{scent.name}</h1>
+        <h1 className="font-serif text-5xl md:text-8xl text-hiraya-brown tracking-wide mb-4">{scent.name}</h1>
         <div className="w-16 h-px bg-gold mx-auto mb-4" />
         <p className="text-sm tracking-widest uppercase text-gold mb-6">{scent.mood}</p>
         <p className="font-serif text-xl text-hiraya-brown opacity-70 italic max-w-md mx-auto">{scent.tagline}</p>
       </section>
 
       {/* Details */}
-      <section className="max-w-4xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 gap-12">
+      <section className="max-w-4xl mx-auto px-4 md:px-6 py-10 md:py-16 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
         <div>
           <p className="text-xs tracking-[0.4em] uppercase text-gold mb-4">About</p>
           <p className="text-base text-hiraya-brown leading-relaxed opacity-80">{scent.description}</p>

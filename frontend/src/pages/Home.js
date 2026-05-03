@@ -49,9 +49,9 @@ export default function Home() {
   return (
     <div>
       {/* Hero */}
-      <section className="bg-cream min-h-[80vh] flex flex-col items-center justify-center text-center px-6 py-20 border-b border-gold-light">
+      <section className="bg-cream min-h-[80vh] flex flex-col items-center justify-center text-center px-4 md:px-6 py-16 md:py-20 border-b border-gold-light">
         <p className="text-xs tracking-[0.5em] uppercase text-gold mb-4">Filipino Heritage — Est. 2024</p>
-        <h1 className="font-serif text-5xl md:text-7xl text-hiraya-brown tracking-wide mb-4">Hiraya</h1>
+        <h1 className="font-serif text-4xl md:text-7xl text-hiraya-brown tracking-wide mb-4">Hiraya</h1>
         <div className="w-24 h-px bg-gold mx-auto mb-4" />
         <p className="text-lg tracking-[0.3em] uppercase text-hiraya-brown-light mb-8">Scents of Emotion</p>
         <p className="max-w-xl text-base text-hiraya-brown opacity-70 leading-relaxed mb-10">
@@ -64,10 +64,10 @@ export default function Home() {
       </section>
 
       {/* Scents */}
-      <section id="scents" className="max-w-6xl mx-auto px-6 py-20">
+      <section id="scents" className="max-w-6xl mx-auto px-4 md:px-6 py-12 md:py-20">
         <div className="text-center mb-12">
           <p className="text-xs tracking-[0.4em] uppercase text-gold mb-2">Our Collection</p>
-          <h2 className="font-serif text-4xl text-hiraya-brown">Available Scents</h2>
+          <h2 className="font-serif text-3xl md:text-4xl text-hiraya-brown">Available Scents</h2>
           <div className="w-16 h-px bg-gold mx-auto mt-4" />
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -93,10 +93,10 @@ export default function Home() {
       <div className="max-w-6xl mx-auto px-6"><div className="divider-gold" /></div>
 
       {/* Community Feed */}
-      <section id="community" className="max-w-6xl mx-auto px-6 py-20">
+      <section id="community" className="max-w-6xl mx-auto px-4 md:px-6 py-12 md:py-20">
         <div className="text-center mb-12">
           <p className="text-xs tracking-[0.4em] uppercase text-gold mb-2">Community</p>
-          <h2 className="font-serif text-4xl text-hiraya-brown">Recent Discussions</h2>
+          <h2 className="font-serif text-3xl md:text-4xl text-hiraya-brown">Recent Discussions</h2>
           <div className="w-16 h-px bg-gold mx-auto mt-4" />
           <p className="text-sm text-hiraya-brown opacity-60 mt-4">See what people are saying about each scent.</p>
         </div>
@@ -137,10 +137,10 @@ export default function Home() {
       <div className="max-w-6xl mx-auto px-6"><div className="divider-gold" /></div>
 
       {/* Reviews */}
-      <section id="reviews" className="max-w-6xl mx-auto px-6 py-20">
+      <section id="reviews" className="max-w-6xl mx-auto px-4 md:px-6 py-12 md:py-20">
         <div className="text-center mb-12">
           <p className="text-xs tracking-[0.4em] uppercase text-gold mb-2">Feedback</p>
-          <h2 className="font-serif text-4xl text-hiraya-brown">What People Feel</h2>
+          <h2 className="font-serif text-3xl md:text-4xl text-hiraya-brown">What People Feel</h2>
           <div className="w-16 h-px bg-gold mx-auto mt-4" />
         </div>
 
@@ -152,10 +152,10 @@ export default function Home() {
             )}
             {reviews.map((r, i) => (
               <div key={i} className="border border-gold-light p-6 bg-cream">
-                <p className="text-sm text-hiraya-brown leading-relaxed mb-4 italic">"{r.comment}"</p>
+                <p className="text-sm text-hiraya-brown leading-relaxed mb-4 italic">"{r.review}"</p>
                 <div className="flex items-center justify-between">
                   <div>
-                    <p className="text-xs tracking-widest uppercase text-hiraya-brown font-semibold">{r.author || 'Anonymous'}</p>
+                    <p className="text-xs tracking-widest uppercase text-hiraya-brown font-semibold">{r.name || 'Anonymous'}</p>
                     <p className="text-xs text-gold">{r.scent?.name}</p>
                   </div>
                   <div className="flex gap-0.5">
@@ -169,7 +169,7 @@ export default function Home() {
           </div>
 
           {/* Review Form */}
-          <div className="border border-gold-light p-8 bg-cream h-fit">
+          <div className="border border-gold-light p-5 md:p-8 bg-cream h-fit">
             <p className="text-xs tracking-[0.4em] uppercase text-gold mb-6">Leave a Review</p>
             {submitted && (
               <p className="text-xs tracking-widest uppercase text-gold mb-4">Thank you for your review.</p>
@@ -238,9 +238,9 @@ export default function Home() {
       </section>
 
       {/* QR CTA */}
-      <section className="bg-hiraya-brown text-cream py-20 px-6 text-center">
+      <section className="bg-hiraya-brown text-cream py-14 md:py-20 px-4 md:px-6 text-center">
         <p className="text-xs tracking-[0.5em] uppercase text-gold mb-4">Personal QR</p>
-        <h2 className="font-serif text-4xl text-gold-light mb-4">Say It With a Scent</h2>
+        <h2 className="font-serif text-3xl md:text-4xl text-gold-light mb-4">Say It With a Scent</h2>
         <p className="max-w-md mx-auto text-sm opacity-70 leading-relaxed mb-8">
           Create a personalized message tied to a QR code. Perfect for confessions, anniversaries, or anything your heart wants to say.
         </p>

@@ -47,7 +47,7 @@ export default function CreateMessage() {
   };
 
   return (
-    <div className="max-w-xl mx-auto px-6 py-20">
+    <div className="max-w-xl mx-auto px-4 md:px-6 py-10 md:py-20">
       <div className="text-center mb-10">
         <p className="text-xs tracking-[0.5em] uppercase text-gold mb-2">Personal QR</p>
         <h1 className="font-serif text-4xl text-hiraya-brown mb-4">Create Your Message</h1>
@@ -111,8 +111,8 @@ export default function CreateMessage() {
 
       {step === 2 && (
         <div className="flex flex-col items-center gap-6 text-center">
-          <div className="border border-gold-light p-8 bg-cream-dark" ref={qrRef}>
-            <QRCodeCanvas value={qrUrl} size={220} fgColor="#3D2B1F" bgColor="#EDE0C4" level="H" />
+          <div className="border border-gold-light p-4 md:p-8 bg-cream-dark" ref={qrRef}>
+            <QRCodeCanvas value={qrUrl} size={180} fgColor="#3D2B1F" bgColor="#EDE0C4" level="H" />
           </div>
 
           <div>

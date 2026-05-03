@@ -39,7 +39,7 @@ export default function MessagePage() {
   });
 
   return (
-    <div className="min-h-[80vh] flex items-center justify-center px-6 py-20 bg-cream">
+    <div className="min-h-[80vh] flex items-center justify-center px-4 md:px-6 py-10 md:py-20 bg-cream">
       <div className="max-w-lg w-full">
         <div className="text-center mb-10">
           <p className="text-xs tracking-[0.5em] uppercase text-gold mb-2">A message for you</p>
@@ -49,7 +49,7 @@ export default function MessagePage() {
           <div className="w-16 h-px bg-gold mx-auto" />
         </div>
 
-        <div className="border border-gold-light bg-cream-dark p-10 text-center relative">
+        <div className="border border-gold-light bg-cream-dark p-6 md:p-10 text-center relative">
           <span className="absolute top-3 left-3 text-gold-light text-lg leading-none">&#10022;</span>
           <span className="absolute top-3 right-3 text-gold-light text-lg leading-none">&#10022;</span>
           <span className="absolute bottom-3 left-3 text-gold-light text-lg leading-none">&#10022;</span>

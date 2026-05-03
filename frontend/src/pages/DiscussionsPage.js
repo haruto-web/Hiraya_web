@@ -30,7 +30,7 @@ export default function DiscussionsPage() {
   const filteredPosts = filter === 'all' ? posts : posts.filter(p => p.scentId === parseInt(filter));
 
   return (
-    <div className="max-w-6xl mx-auto px-6 py-16">
+    <div className="max-w-6xl mx-auto px-4 md:px-6 py-10 md:py-16">
       <div className="mb-10">
         <p className="text-xs tracking-[0.5em] uppercase text-gold mb-2">Community</p>
         <h1 className="font-serif text-5xl text-hiraya-brown mb-4">All Discussions</h1>

@@ -87,9 +87,9 @@ export default function AdminPage() {
   const totalPosts = posts.length;
 
   return (
-    <div className="max-w-5xl mx-auto px-6 py-16">
+    <div className="max-w-5xl mx-auto px-4 md:px-6 py-10 md:py-16">
       {/* Header */}
-      <div className="flex items-center justify-between mb-10">
+      <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between mb-10 gap-4">
         <div>
           <p className="text-xs tracking-[0.5em] uppercase text-gold mb-1">Admin</p>
           <h1 className="font-serif text-4xl text-hiraya-brown">Dashboard</h1>
@@ -101,7 +101,7 @@ export default function AdminPage() {
       </div>
 
       {/* Tabs */}
-      <div className="flex gap-0 border-b border-gold-light mb-10">
+      <div className="flex overflow-x-auto gap-0 border-b border-gold-light mb-10">
         {tabs.map(tab => (
           <button
             key={tab}
@@ -119,7 +119,7 @@ export default function AdminPage() {
 
       {/* Overview */}
       {activeTab === 'Overview' && (
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
           {[
             { label: 'Total Scents', value: scentsData.length },
             { label: 'Community Posts', value: totalPosts },

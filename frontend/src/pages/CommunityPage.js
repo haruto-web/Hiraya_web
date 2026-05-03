@@ -64,7 +64,7 @@ export default function CommunityPage() {
   };
 
   return (
-    <div className="max-w-3xl mx-auto px-6 py-16">
+    <div className="max-w-3xl mx-auto px-4 md:px-6 py-10 md:py-16">
       <div className="mb-10">
         <Link to={`/scents/${scentId}`} className="text-xs tracking-widest uppercase text-gold hover:text-gold-light transition-colors">
           &larr; Back to {scentName}
