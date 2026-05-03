@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+  body {
+    background-color: #F5EDD6;
+    color: #3D2B1F;
+    font-family: 'Cormorant Garamond', serif;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer components {
+  .btn-gold {
+    @apply bg-gold text-cream px-6 py-2 text-sm tracking-widest uppercase border border-gold hover:bg-gold-light hover:border-gold-light transition-all duration-300;
+  }
+
+  .btn-outline {
+    @apply bg-transparent text-gold px-6 py-2 text-sm tracking-widest uppercase border border-gold hover:bg-gold hover:text-cream transition-all duration-300;
+  }
+
+  .divider-gold {
+    @apply border-t border-gold-light opacity-50 my-6;
+  }
+}
