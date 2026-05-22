@@ -3,11 +3,11 @@ import { Link } from 'react-router-dom';
 import { getReviews, createReview, getPosts } from '../api';
 
 const scents = [
-  { id: 1, name: 'Tibok', category: 'For Her', mood: 'Tender & Longing', notes: 'Rose, Jasmine, Peony', color: 'from-gold-pale to-cream' },
-  { id: 2, name: 'Hangin', category: 'For Her', mood: 'Free & Ethereal', notes: 'Citrus, Green Tea, Bamboo', color: 'from-gold-light to-cream' },
-  { id: 3, name: 'Alab', category: 'For Him', mood: 'Intense & Passionate', notes: 'Cinnamon, Black Pepper, Amber', color: 'from-hiraya-brown to-hiraya-brown-light' },
-  { id: 4, name: 'Ulan', category: 'For Him', mood: 'Calm & Nostalgic', notes: 'Sandalwood, Cedarwood, Vetiver', color: 'from-navy-light to-navy' },
-  { id: 5, name: 'Pahinga', category: 'Unisex', mood: 'Peaceful & Grounding', notes: 'Lavender, Chamomile, Sage', color: 'from-gold to-hiraya-brown' },
+  { id: 1, name: 'Tibok', category: 'For Her', mood: 'Tender & Longing', notes: 'Rose, Jasmine, Peony', color: 'from-gold-pale to-cream', image: '/images/tibok.png' },
+  { id: 2, name: 'Hangin', category: 'For Her', mood: 'Free & Ethereal', notes: 'Citrus, Green Tea, Bamboo', color: 'from-gold-light to-cream', image: '/images/hangin.png' },
+  { id: 3, name: 'Alab', category: 'For Him', mood: 'Intense & Passionate', notes: 'Cinnamon, Black Pepper, Amber', color: 'from-hiraya-brown to-hiraya-brown-light', image: '/images/alab.png' },
+  { id: 4, name: 'Ulan', category: 'For Him', mood: 'Calm & Nostalgic', notes: 'Sandalwood, Cedarwood, Vetiver', color: 'from-navy-light to-navy', image: '/images/ulan.png' },
+  { id: 5, name: 'Pahinga', category: 'Unisex', mood: 'Peaceful & Grounding', notes: 'Lavender, Chamomile, Sage', color: 'from-gold to-hiraya-brown', image: '/images/pahinga.png' },
 ];
 
 export default function Home() {
@@ -77,7 +77,14 @@ export default function Home() {
               to={`/scents/${scent.id}`}
               className="group border border-gold-light bg-cream hover:border-gold transition-all duration-300 p-6 flex flex-col gap-3"
             >
-              <div className={`w-full h-32 bg-gradient-to-br ${scent.color} opacity-60 group-hover:opacity-80 transition-opacity`} />
+              <div className="w-full overflow-hidden rounded-xl">
+                <img
+                  src={scent.image}
+                  alt={scent.name}
+                  className="w-full h-44 sm:h-52 object-cover object-center transition-transform duration-300 group-hover:scale-105"
+                  loading="lazy"
+                />
+              </div>
               <div className="flex items-center justify-between">
                 <h3 className="font-serif text-xl text-hiraya-brown">{scent.name}</h3>
                 <span className="text-xs tracking-widest uppercase text-navy border border-navy px-2 py-0.5 opacity-60">{scent.category}</span>
