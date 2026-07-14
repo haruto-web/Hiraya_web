@@ -8,7 +8,7 @@ export default function Footer() {
         <div className="text-center md:text-left">
           <p className="font-serif text-xl tracking-widest uppercase text-gold">Hiraya</p>
           <p className="text-xs tracking-[0.3em] text-gold-light uppercase mt-1">Scents of Emotion</p>
-          <p className="text-xs text-cream-dark opacity-60 mt-2">Filipino Heritage — Est. 2024</p>
+          <p className="text-xs text-cream-dark opacity-60 mt-2">Filipino Heritage — Est. 2026</p>
         </div>
 
         <div className="flex gap-8">
