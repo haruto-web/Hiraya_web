@@ -3,7 +3,7 @@ import { useParams, Link } from 'react-router-dom';
 
 const scents = {
   1: {
-    name: 'Tibok',
+    name: 'Amour',
     category: 'For Her',
     tagline: 'The heartbeat before you say it.',
     mood: 'Tender & Longing',
@@ -15,7 +15,7 @@ const scents = {
     feeling: 'Wear it when you want to be remembered.',
   },
   2: {
-    name: 'Hangin',
+    name: 'Élan',
     category: 'For Her',
     tagline: 'Light as a breath, free as the wind.',
     mood: 'Free & Ethereal',
@@ -27,7 +27,7 @@ const scents = {
     feeling: 'Wear it when you need to feel free.',
   },
   3: {
-    name: 'Alab',
+    name: 'Velour',
     category: 'For Him',
     tagline: 'The fire that does not ask permission.',
     mood: 'Intense & Passionate',
@@ -39,7 +39,7 @@ const scents = {
     feeling: 'Wear it when you want to leave a mark.',
   },
   4: {
-    name: 'Ulan',
+    name: 'Memoire',
     category: 'For Him',
     tagline: 'Every raindrop is a memory.',
     mood: 'Calm & Nostalgic',
@@ -51,7 +51,7 @@ const scents = {
     feeling: 'Wear it when you want to feel grounded.',
   },
   5: {
-    name: 'Pahinga',
+    name: 'Reverie',
     category: 'Unisex',
     tagline: 'Rest is not giving up. It is coming home.',
     mood: 'Peaceful & Grounding',

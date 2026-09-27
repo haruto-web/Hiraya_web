@@ -3,11 +3,11 @@ import { Link } from 'react-router-dom';
 import { getReviews, createReview, getPosts } from '../api';
 
 const scents = [
-  { id: 1, name: 'Tibok', category: 'For Her', mood: 'Tender & Longing', notes: 'Rose, Jasmine, Peony', color: 'from-gold-pale to-cream', image: '/images/tibok.png' },
-  { id: 2, name: 'Hangin', category: 'For Her', mood: 'Free & Ethereal', notes: 'Citrus, Green Tea, Bamboo', color: 'from-gold-light to-cream', image: '/images/hangin.png' },
-  { id: 3, name: 'Alab', category: 'For Him', mood: 'Intense & Passionate', notes: 'Cinnamon, Black Pepper, Amber', color: 'from-hiraya-brown to-hiraya-brown-light', image: '/images/alab.png' },
-  { id: 4, name: 'Ulan', category: 'For Him', mood: 'Calm & Nostalgic', notes: 'Sandalwood, Cedarwood, Vetiver', color: 'from-navy-light to-navy', image: '/images/ulan.png' },
-  { id: 5, name: 'Pahinga', category: 'Unisex', mood: 'Peaceful & Grounding', notes: 'Lavender, Chamomile, Sage', color: 'from-gold to-hiraya-brown', image: '/images/pahinga.png' },
+  { id: 1, name: 'Amour', category: 'For Her', mood: 'Tender & Longing', notes: 'Rose, Jasmine, Peony', color: 'from-gold-pale to-cream', image: '/images/tibok.png' },
+  { id: 2, name: 'Élan', category: 'For Her', mood: 'Free & Ethereal', notes: 'Citrus, Green Tea, Bamboo', color: 'from-gold-light to-cream', image: '/images/hangin.png' },
+  { id: 3, name: 'Velour', category: 'For Him', mood: 'Intense & Passionate', notes: 'Cinnamon, Black Pepper, Amber', color: 'from-hiraya-brown to-hiraya-brown-light', image: '/images/alab.png' },
+  { id: 4, name: 'Memoire', category: 'For Him', mood: 'Calm & Nostalgic', notes: 'Sandalwood, Cedarwood, Vetiver', color: 'from-navy-light to-navy', image: '/images/ulan.png' },
+  { id: 5, name: 'Reverie', category: 'Unisex', mood: 'Peaceful & Grounding', notes: 'Lavender, Chamomile, Sage', color: 'from-gold to-hiraya-brown', image: '/images/pahinga.png' },
 ];
 
 export default function Home() {

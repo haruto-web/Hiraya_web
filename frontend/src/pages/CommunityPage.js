@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { getPosts, createPost, createComment, toggleLike } from '../api';
 
-const scentNames = { 1: 'Tibok', 2: 'Hangin', 3: 'Alab', 4: 'Ulan', 5: 'Pahinga' };
+const scentNames = { 1: 'Amour', 2: 'Élan', 3: 'Velour', 4: 'Memoire', 5: 'Reverie' };
 
 export default function CommunityPage() {
   const { scentId } = useParams();

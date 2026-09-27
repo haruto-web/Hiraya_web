@@ -5,18 +5,18 @@ import { getMessages, deleteMessage as apiDeleteMessage, flagPost, deletePost } 
 const tabs = ['Overview', 'Scents', 'Community', 'Messages'];
 
 const scentsData = [
-  { id: 1, name: 'Tibok', category: 'For Her', notes: 'Rose, Jasmine, Peony', posts: 12 },
-  { id: 2, name: 'Hangin', category: 'For Her', notes: 'Citrus, Green Tea, Bamboo', posts: 8 },
-  { id: 3, name: 'Alab', category: 'For Him', notes: 'Cinnamon, Black Pepper, Amber', posts: 15 },
-  { id: 4, name: 'Ulan', category: 'For Him', notes: 'Sandalwood, Cedarwood, Vetiver', posts: 20 },
-  { id: 5, name: 'Pahinga', category: 'Unisex', notes: 'Lavender, Chamomile, Sage', posts: 10 },
+  { id: 1, name: 'Amour', category: 'For Her', notes: 'Rose, Jasmine, Peony', posts: 12 },
+  { id: 2, name: 'Élan', category: 'For Her', notes: 'Citrus, Green Tea, Bamboo', posts: 8 },
+  { id: 3, name: 'Velour', category: 'For Him', notes: 'Cinnamon, Black Pepper, Amber', posts: 15 },
+  { id: 4, name: 'Memoire', category: 'For Him', notes: 'Sandalwood, Cedarwood, Vetiver', posts: 20 },
+  { id: 5, name: 'Reverie', category: 'Unisex', notes: 'Lavender, Chamomile, Sage', posts: 10 },
 ];
 
 const communityPosts = [
-  { id: 1, scent: 'Ulan', author: 'Anonymous', content: 'I wore this on the day I finally said what I felt.', flagged: false },
-  { id: 2, scent: 'Tibok', author: 'J. Reyes', content: 'There is something about this scent that makes me feel seen.', flagged: false },
-  { id: 3, scent: 'Alab', author: 'Anonymous', content: 'Bold and intense. I get compliments every single day.', flagged: true },
-  { id: 4, scent: 'Pahinga', author: 'M. Santos', content: 'The only scent that actually calms me down after a long day.', flagged: false },
+  { id: 1, scent: 'Memoire', author: 'Anonymous', content: 'I wore this on the day I finally said what I felt.', flagged: false },
+  { id: 2, scent: 'Amour', author: 'J. Reyes', content: 'There is something about this scent that makes me feel seen.', flagged: false },
+  { id: 3, scent: 'Velour', author: 'Anonymous', content: 'Bold and intense. I get compliments every single day.', flagged: true },
+  { id: 4, scent: 'Reverie', author: 'M. Santos', content: 'The only scent that actually calms me down after a long day.', flagged: false },
 ];
 
 export default function AdminPage() {

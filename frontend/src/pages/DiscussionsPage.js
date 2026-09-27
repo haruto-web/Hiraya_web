@@ -3,11 +3,11 @@ import { Link } from 'react-router-dom';
 import { getPosts } from '../api';
 
 const scents = [
-  { id: 1, name: 'Tibok' },
-  { id: 2, name: 'Hangin' },
-  { id: 3, name: 'Alab' },
-  { id: 4, name: 'Ulan' },
-  { id: 5, name: 'Pahinga' },
+  { id: 1, name: 'Amour' },
+  { id: 2, name: 'Élan' },
+  { id: 3, name: 'Velour' },
+  { id: 4, name: 'Memoire' },
+  { id: 5, name: 'Reverie' },
 ];
 
 export default function DiscussionsPage() {
